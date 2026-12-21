@@ -2,7 +2,7 @@
   "title": "Banks and Slater separation index is 14: Lean 4 proof",
   "upload_type": "software",
   "creators": [
-    {"name": "Surname, Given names"}
+    {"name": "Gunananthan, Dava Xi"}
   ],
   "description": "Lean 4 project. Main theorem: BanksSlater.banks_slater_separation_index in FE/BanksSlater/Main.lean. Lean v4.38.0-rc2, Mathlib d39fa88c (pinned in lake-manifest.json). Unpack FE/BanksSlater/lrat/l13.lrat.xz before lake build.",
   "license": "apache-2.0",
